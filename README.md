@@ -13,7 +13,7 @@
 
 ## OpenLife
 
-[![OpenLife — из разговора в протокол](https://raw.githubusercontent.com/NESHTAT/openlife/main/web/public/openlife.png)](https://neshtat.github.io/openlife/)
+[![OpenLife — из разговора в протокол](https://openlife.neshtat.ru/openlife.png)](https://openlife.neshtat.ru/)
 
 Кто взял задачу и о каком сроке договорились? OpenLife расшифровывает встречи и собирает решения и поручения в протокол. Нажмите на таймкод, чтобы сверить формулировку с записью.
 
@@ -21,4 +21,4 @@
 
 **На своём сервере** — запись, расшифровка, поиск по разговорам и вопросы к AI. Вы выбираете модели и срок хранения данных.
 
-[**Попробовать демо ↗**](https://neshtat.github.io/openlife/) · [Исходный код](https://github.com/NESHTAT/openlife) · [Установка](https://github.com/NESHTAT/openlife#быстрый-старт) · [Apache 2.0](https://github.com/NESHTAT/openlife/blob/main/LICENSE)
+[**Попробовать демо ↗**](https://openlife.neshtat.ru/) · [Исходный код](https://github.com/NESHTAT/openlife) · [Установка](https://github.com/NESHTAT/openlife#быстрый-старт) · [Apache 2.0](https://github.com/NESHTAT/openlife/blob/main/LICENSE)
