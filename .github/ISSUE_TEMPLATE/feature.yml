@@ -1,0 +1,17 @@
+name: Предложение
+description: Сценарий использования или улучшение продукта
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Какую задачу нужно решить?
+      description: Приведите пример без реальных данных и секретов
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: По каким признакам будет понятно, что задача решена?
+    validations:
+      required: true
