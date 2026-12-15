@@ -7,7 +7,7 @@
 Создаём AI-продукты, автоматизируем рабочие процессы<br>
 и связываем корпоративные системы
 
-[Сайт компании ↗](https://neshtat.ru/ru/) · [Открытые проекты](https://github.com/orgs/NESHTAT/repositories) · [Стандарт проектов](STANDARDS.md) · [Новый проект](https://github.com/NESHTAT/project-template/generate)
+[Сайт компании ↗](https://neshtat.ru/ru/) · [Доска продуктов](PRODUCTS.md) · [Стандарт проектов](STANDARDS.md) · [Новый проект](https://github.com/NESHTAT/project-template/generate)
 
 </div>
 
