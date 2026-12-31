@@ -9,9 +9,17 @@
 Создаём AI-продукты, автоматизируем рабочие процессы<br>
 и связываем корпоративные системы
 
-[Сайт компании ↗](https://neshtat.ru/ru/) · [Доска продуктов](https://github.com/NESHTAT/.github/blob/main/PRODUCTS.md) · [Стандарт проектов](https://github.com/NESHTAT/.github/blob/main/STANDARDS.md) · [Новый проект](https://github.com/NESHTAT/project-template/generate)
+[Сайт компании ↗](https://neshtat.ru/ru/) · [Доска OpenLife](https://github.com/NESHTAT/.github/blob/main/PRODUCTS.md) · [Стандарт проектов](https://github.com/NESHTAT/.github/blob/main/STANDARDS.md) · [Новый проект](https://github.com/NESHTAT/project-template/generate)
 
 </div>
+
+## Проверьте сами
+
+Встречу перенесли. Назовёт ли ИИ нужный зал, если старый номер стоит последним? [Посмотрите результат пилота](https://neshtat.ru/ru/research/revision/).
+
+Для локального чата на Mac с Apple Silicon попробуйте [ZUN](https://github.com/NESHTAT/zun).<br>
+Если работаете с MLX-LM, откройте [сборки Qwen3 и исследование ExpertPack](https://huggingface.co/collections/neshtat/zun-models-for-apple-silicon).<br>
+Нашли ошибку в ZUN? [Сообщите о ней](https://github.com/NESHTAT/zun/issues/new/choose).
 
 ## Проекты
 

@@ -8,9 +8,17 @@
 
 We build AI products, automate workflows and connect enterprise systems.
 
-[Website](https://neshtat.ru/) · [Product board](https://github.com/NESHTAT/.github/blob/main/PRODUCTS.md) · [Project standards](https://github.com/NESHTAT/.github/blob/main/STANDARDS.md) · [New project](https://github.com/NESHTAT/project-template/generate)
+[Website](https://neshtat.ru/) · [OpenLife board](https://github.com/NESHTAT/.github/blob/main/PRODUCTS.md) · [Project standards](https://github.com/NESHTAT/.github/blob/main/STANDARDS.md) · [New project](https://github.com/NESHTAT/project-template/generate)
 
 </div>
+
+## Try an experiment
+
+The meeting moved. Does an AI assistant choose the right room when the old room number appears last? [See the pilot](https://neshtat.ru/en/research/revision/).
+
+Run local models on Apple Silicon with [ZUN](https://github.com/NESHTAT/zun).<br>
+For MLX-LM users, explore our [Qwen3 conversions and ExpertPack research](https://huggingface.co/collections/neshtat/zun-models-for-apple-silicon).<br>
+Found a problem with ZUN? [Report it here](https://github.com/NESHTAT/zun/issues/new/choose).
 
 ## Projects
 
